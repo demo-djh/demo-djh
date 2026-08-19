@@ -4,8 +4,6 @@
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=demo-dai&style=for-the-badge&color=blueviolet" alt="访问计数器" />
-    <img src="https://img.shields.io/github/followers/demo-dai?style=for-the-badge&color=FF5F6D&labelColor=141321" alt="关注者" />
-    <img src="https://img.shields.io/github/stars/demo-dai?style=for-the-badge&color=FFC371&labelColor=141321" alt="星标" />
     
   </p>
  
