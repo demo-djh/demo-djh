@@ -1,9 +1,11 @@
 # Hi 👋, I'm Jinhang Dai(Demo)
 
 ### A graduate student majoring in Artificial Intelligence
+![My GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=demo-djh&count_private=true&theme=aura&hide=contribs&show_icons=true&include_all_commits=true&line_height=24.0) ![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=demo-djh&theme=aura&layout=compact&card_width=360&exclude_repo=qdan-res,qdan-static)
+
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=demo-dai&style=for-the-badge&color=blueviolet" alt="访问计数器" />
+    <img src="https://komarev.com/ghpvc/?username=demo-djh&style=for-the-badge&color=blueviolet" alt="访问计数器" />
     
   </p>
  
